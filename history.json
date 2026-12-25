@@ -1,0 +1,1492 @@
+{
+  "schemaVersion": 1,
+  "repo": "openRin/Rin",
+  "updatedAt": "2026-12-25T07:05:04.437Z",
+  "entries": [
+    {
+      "sha": "44600787ab88dc77ccf6c5e8bff41f7c0e5b0a9e",
+      "shortSha": "4460078",
+      "timestamp": "2026-12-21T12:20:36.566Z",
+      "message": "fix(r2-mirror,entries): live page-level progress, bypass stale status cache, and localize cache notices",
+      "ref": "main",
+      "report": {
+        "generatedAt": "2026-12-21T12:20:36.566Z",
+        "bundles": [
+          {
+            "name": "bundle/worker/entry",
+            "category": "core",
+            "rawBytes": 24837,
+            "gzipBytes": 7100,
+            "files": 1
+          },
+          {
+            "name": "bundle/worker/total",
+            "category": "core",
+            "rawBytes": 1245964,
+            "gzipBytes": 471414,
+            "files": 238
+          },
+          {
+            "name": "bundle/client/core-js",
+            "category": "core",
+            "rawBytes": 23110,
+            "gzipBytes": 9616,
+            "files": 7
+          },
+          {
+            "name": "bundle/client/core-css",
+            "category": "core",
+            "rawBytes": 87754,
+            "gzipBytes": 15875,
+            "files": 2
+          },
+          {
+            "name": "bundle/client/app",
+            "category": "core",
+            "rawBytes": 237524,
+            "gzipBytes": 73613,
+            "files": 44
+          },
+          {
+            "name": "bundle/client/lazy-vendors",
+            "category": "core",
+            "rawBytes": 7008595,
+            "gzipBytes": 1522517,
+            "files": 152
+          },
+          {
+            "name": "bundle/client/total",
+            "category": "core",
+            "rawBytes": 7246119,
+            "gzipBytes": 1596130,
+            "files": 196
+          },
+          {
+            "name": "bundle/admin/entry",
+            "category": "core",
+            "rawBytes": 384698,
+            "gzipBytes": 116174,
+            "files": 5
+          },
+          {
+            "name": "bundle/admin/total",
+            "category": "core",
+            "rawBytes": 1456916,
+            "gzipBytes": 461141,
+            "files": 108
+          },
+          {
+            "name": "bundle/theme/classic-css",
+            "category": "core",
+            "rawBytes": 43168,
+            "gzipBytes": 7681,
+            "files": 1
+          },
+          {
+            "name": "plugin/ai-summary",
+            "category": "plugin",
+            "rawBytes": 10903,
+            "gzipBytes": 5611,
+            "files": 9
+          },
+          {
+            "name": "plugin/analytics",
+            "category": "plugin",
+            "rawBytes": 20050,
+            "gzipBytes": 9519,
+            "files": 13
+          },
+          {
+            "name": "plugin/analytics-insights",
+            "category": "plugin",
+            "rawBytes": 72196,
+            "gzipBytes": 28097,
+            "files": 15
+          },
+          {
+            "name": "plugin/categories",
+            "category": "plugin",
+            "rawBytes": 46602,
+            "gzipBytes": 19551,
+            "files": 16
+          },
+          {
+            "name": "plugin/comments",
+            "category": "plugin",
+            "rawBytes": 113394,
+            "gzipBytes": 40620,
+            "files": 23
+          },
+          {
+            "name": "plugin/entries",
+            "category": "plugin",
+            "rawBytes": 200358,
+            "gzipBytes": 74172,
+            "files": 36
+          },
+          {
+            "name": "plugin/friends",
+            "category": "plugin",
+            "rawBytes": 112355,
+            "gzipBytes": 44537,
+            "files": 24
+          },
+          {
+            "name": "plugin/importer",
+            "category": "plugin",
+            "rawBytes": 65028,
+            "gzipBytes": 23701,
+            "files": 9
+          },
+          {
+            "name": "plugin/media",
+            "category": "plugin",
+            "rawBytes": 168387,
+            "gzipBytes": 62400,
+            "files": 29
+          },
+          {
+            "name": "plugin/moments",
+            "category": "plugin",
+            "rawBytes": 48167,
+            "gzipBytes": 20365,
+            "files": 15
+          },
+          {
+            "name": "plugin/r2-mirror",
+            "category": "plugin",
+            "rawBytes": 43137,
+            "gzipBytes": 18744,
+            "files": 14
+          },
+          {
+            "name": "plugin/revisions",
+            "category": "plugin",
+            "rawBytes": 36862,
+            "gzipBytes": 14498,
+            "files": 13
+          },
+          {
+            "name": "plugin/search",
+            "category": "plugin",
+            "rawBytes": 14963,
+            "gzipBytes": 6967,
+            "files": 7
+          },
+          {
+            "name": "plugin/tags",
+            "category": "plugin",
+            "rawBytes": 16053,
+            "gzipBytes": 7065,
+            "files": 5
+          }
+        ],
+        "d1": [
+          {
+            "name": "perf/d1/api-site",
+            "roundtrips": 1,
+            "queries": 1
+          },
+          {
+            "name": "perf/d1/api-entries-list",
+            "roundtrips": 1,
+            "queries": 4
+          },
+          {
+            "name": "perf/d1/api-entry-detail",
+            "roundtrips": 1,
+            "queries": 3
+          },
+          {
+            "name": "perf/d1/api-entry-create",
+            "roundtrips": 4,
+            "queries": 5
+          },
+          {
+            "name": "perf/d1/api-tags",
+            "roundtrips": 1,
+            "queries": 1
+          },
+          {
+            "name": "perf/d1/api-search",
+            "roundtrips": 1,
+            "queries": 1
+          },
+          {
+            "name": "perf/d1/ssr-home",
+            "roundtrips": 1,
+            "queries": 4
+          },
+          {
+            "name": "perf/d1/ssr-entry",
+            "roundtrips": 1,
+            "queries": 6
+          },
+          {
+            "name": "perf/d1/ssr-tags",
+            "roundtrips": 1,
+            "queries": 2
+          }
+        ],
+        "latency": [
+          {
+            "name": "perf/cold-start/worker-module",
+            "stats": {
+              "median": 4311153.5,
+              "mean": 4339172.88,
+              "p25": 4015557.5,
+              "p75": 4542255.75,
+              "p95": 5117753.55,
+              "min": 3609066,
+              "max": 5395803,
+              "samples": 8
+            }
+          },
+          {
+            "name": "perf/ssr/home",
+            "stats": {
+              "median": 1501215,
+              "mean": 1658134.08,
+              "p25": 1439671.25,
+              "p75": 1680217.5,
+              "p95": 2172032.25,
+              "min": 1269534,
+              "max": 10164740,
+              "samples": 120
+            }
+          },
+          {
+            "name": "perf/ssr/entry",
+            "stats": {
+              "median": 907829.5,
+              "mean": 1001955.58,
+              "p25": 881750.75,
+              "p75": 951948,
+              "p95": 1221917.95,
+              "min": 815086,
+              "max": 4937748,
+              "samples": 120
+            }
+          },
+          {
+            "name": "perf/ssr/tags",
+            "stats": {
+              "median": 300503.5,
+              "mean": 321275.66,
+              "p25": 281850.5,
+              "p75": 324376.25,
+              "p95": 368573.65,
+              "min": 239888,
+              "max": 2372100,
+              "samples": 150
+            }
+          },
+          {
+            "name": "perf/api/site",
+            "stats": {
+              "median": 72238,
+              "mean": 80609.49,
+              "p25": 59857,
+              "p75": 86050.75,
+              "p95": 121825.15,
+              "min": 43766,
+              "max": 329612,
+              "samples": 120
+            }
+          },
+          {
+            "name": "perf/api/entries-list",
+            "stats": {
+              "median": 489380,
+              "mean": 497686.52,
+              "p25": 462905.5,
+              "p75": 517021.5,
+              "p95": 602559.6,
+              "min": 423873,
+              "max": 704080,
+              "samples": 100
+            }
+          },
+          {
+            "name": "perf/api/entry-detail",
+            "stats": {
+              "median": 287819,
+              "mean": 381892.9,
+              "p25": 273102.75,
+              "p75": 305877,
+              "p95": 386387.85,
+              "min": 254590,
+              "max": 8086889,
+              "samples": 100
+            }
+          },
+          {
+            "name": "perf/api/entry-create",
+            "stats": {
+              "median": 355685.5,
+              "mean": 378322.13,
+              "p25": 333477.75,
+              "p75": 404914.25,
+              "p95": 475108.35,
+              "min": 288951,
+              "max": 751761,
+              "samples": 30
+            }
+          },
+          {
+            "name": "perf/api/search",
+            "stats": {
+              "median": 388905.5,
+              "mean": 410542.52,
+              "p25": 370778.75,
+              "p75": 420320,
+              "p95": 570930.1,
+              "min": 344764,
+              "max": 605203,
+              "samples": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sha": "562b67922030f4a7a35684081fdd256afb207769",
+      "shortSha": "562b679",
+      "timestamp": "2026-12-25T07:05:04.437Z",
+      "message": "fix(entries): never auto-extract cover images from password-protected posts (#848)",
+      "ref": "main",
+      "report": {
+        "generatedAt": "2026-12-25T07:05:04.437Z",
+        "bundles": [
+          {
+            "name": "bundle/worker/entry",
+            "category": "core",
+            "rawBytes": 25693,
+            "gzipBytes": 7425,
+            "files": 1
+          },
+          {
+            "name": "bundle/worker/total",
+            "category": "core",
+            "rawBytes": 1344308,
+            "gzipBytes": 514173,
+            "files": 256
+          },
+          {
+            "name": "bundle/client/core-js",
+            "category": "core",
+            "rawBytes": 23548,
+            "gzipBytes": 9751,
+            "files": 7
+          },
+          {
+            "name": "bundle/client/core-css",
+            "category": "core",
+            "rawBytes": 90977,
+            "gzipBytes": 16479,
+            "files": 2
+          },
+          {
+            "name": "bundle/client/app",
+            "category": "core",
+            "rawBytes": 251369,
+            "gzipBytes": 78206,
+            "files": 45
+          },
+          {
+            "name": "bundle/client/lazy-vendors",
+            "category": "core",
+            "rawBytes": 7008595,
+            "gzipBytes": 1522517,
+            "files": 152
+          },
+          {
+            "name": "bundle/client/total",
+            "category": "core",
+            "rawBytes": 7259964,
+            "gzipBytes": 1600723,
+            "files": 197
+          },
+          {
+            "name": "bundle/admin/entry",
+            "category": "core",
+            "rawBytes": 391334,
+            "gzipBytes": 117721,
+            "files": 5
+          },
+          {
+            "name": "bundle/admin/total",
+            "category": "core",
+            "rawBytes": 1582261,
+            "gzipBytes": 490918,
+            "files": 109
+          },
+          {
+            "name": "bundle/theme/classic-css",
+            "category": "core",
+            "rawBytes": 45705,
+            "gzipBytes": 8164,
+            "files": 1
+          },
+          {
+            "name": "plugin/ai-summary",
+            "category": "plugin",
+            "rawBytes": 10838,
+            "gzipBytes": 5591,
+            "files": 9
+          },
+          {
+            "name": "plugin/analytics",
+            "category": "plugin",
+            "rawBytes": 23407,
+            "gzipBytes": 10699,
+            "files": 13
+          },
+          {
+            "name": "plugin/analytics-insights",
+            "category": "plugin",
+            "rawBytes": 120533,
+            "gzipBytes": 42952,
+            "files": 16
+          },
+          {
+            "name": "plugin/categories",
+            "category": "plugin",
+            "rawBytes": 47458,
+            "gzipBytes": 20020,
+            "files": 16
+          },
+          {
+            "name": "plugin/comments",
+            "category": "plugin",
+            "rawBytes": 120070,
+            "gzipBytes": 42562,
+            "files": 22
+          },
+          {
+            "name": "plugin/entries",
+            "category": "plugin",
+            "rawBytes": 232413,
+            "gzipBytes": 85912,
+            "files": 38
+          },
+          {
+            "name": "plugin/friends",
+            "category": "plugin",
+            "rawBytes": 113338,
+            "gzipBytes": 45211,
+            "files": 25
+          },
+          {
+            "name": "plugin/importer",
+            "category": "plugin",
+            "rawBytes": 65152,
+            "gzipBytes": 24776,
+            "files": 9
+          },
+          {
+            "name": "plugin/media",
+            "category": "plugin",
+            "rawBytes": 172211,
+            "gzipBytes": 64291,
+            "files": 29
+          },
+          {
+            "name": "plugin/moments",
+            "category": "plugin",
+            "rawBytes": 47648,
+            "gzipBytes": 20187,
+            "files": 16
+          },
+          {
+            "name": "plugin/r2-mirror",
+            "category": "plugin",
+            "rawBytes": 53499,
+            "gzipBytes": 23389,
+            "files": 18
+          },
+          {
+            "name": "plugin/revisions",
+            "category": "plugin",
+            "rawBytes": 38707,
+            "gzipBytes": 15221,
+            "files": 13
+          },
+          {
+            "name": "plugin/search",
+            "category": "plugin",
+            "rawBytes": 15217,
+            "gzipBytes": 7026,
+            "files": 7
+          },
+          {
+            "name": "plugin/tags",
+            "category": "plugin",
+            "rawBytes": 17240,
+            "gzipBytes": 7509,
+            "files": 5
+          }
+        ],
+        "d1": [
+          {
+            "name": "perf/d1/api-site",
+            "roundtrips": 1,
+            "queries": 1
+          },
+          {
+            "name": "perf/d1/api-entries-list",
+            "roundtrips": 1,
+            "queries": 4
+          },
+          {
+            "name": "perf/d1/api-entry-detail",
+            "roundtrips": 1,
+            "queries": 3
+          },
+          {
+            "name": "perf/d1/api-entry-create",
+            "roundtrips": 4,
+            "queries": 6
+          },
+          {
+            "name": "perf/d1/api-tags",
+            "roundtrips": 1,
+            "queries": 1
+          },
+          {
+            "name": "perf/d1/api-search",
+            "roundtrips": 1,
+            "queries": 1
+          },
+          {
+            "name": "perf/d1/ssr-home",
+            "roundtrips": 1,
+            "queries": 4
+          },
+          {
+            "name": "perf/d1/ssr-entry",
+            "roundtrips": 1,
+            "queries": 6
+          },
+          {
+            "name": "perf/d1/ssr-tags",
+            "roundtrips": 1,
+            "queries": 2
+          }
+        ],
+        "latency": [
+          {
+            "name": "perf/cold-start/worker-module",
+            "stats": {
+              "median": 7786172.5,
+              "mean": 7815484.63,
+              "p25": 7328285.5,
+              "p75": 8156710.25,
+              "p95": 9046480.65,
+              "min": 6618066,
+              "max": 9276445,
+              "samples": 8
+            }
+          },
+          {
+            "name": "perf/ssr/home",
+            "stats": {
+              "median": 1939087,
+              "mean": 2030372.89,
+              "p25": 1889556.5,
+              "p75": 2000356.75,
+              "p95": 2336353.8,
+              "min": 1713559,
+              "max": 7943619,
+              "samples": 120
+            }
+          },
+          {
+            "name": "perf/ssr/entry",
+            "stats": {
+              "median": 1236055,
+              "mean": 1345245.58,
+              "p25": 1196145.75,
+              "p75": 1314316.75,
+              "p95": 1666519.7,
+              "min": 1123364,
+              "max": 4184097,
+              "samples": 120
+            }
+          },
+          {
+            "name": "perf/ssr/tags",
+            "stats": {
+              "median": 380483,
+              "mean": 389326.35,
+              "p25": 362159,
+              "p75": 401434.25,
+              "p95": 508405.8,
+              "min": 314299,
+              "max": 612838,
+              "samples": 150
+            }
+          },
+          {
+            "name": "perf/api/site",
+            "stats": {
+              "median": 107671.5,
+              "mean": 142445.62,
+              "p25": 95589.75,
+              "p75": 126429.75,
+              "p95": 170371.55,
+              "min": 84779,
+              "max": 2871308,
+              "samples": 120
+            }
+          },
+          {
+            "name": "perf/api/entries-list",
+            "stats": {
+              "median": 631542.5,
+              "mean": 668613.5,
+              "p25": 605594.5,
+              "p75": 702583.25,
+              "p95": 859490.1,
+              "min": 578955,
+              "max": 936915,
+              "samples": 100
+            }
+          },
+          {
+            "name": "perf/api/entry-detail",
+            "stats": {
+              "median": 368776,
+              "mean": 386686.54,
+              "p25": 352728.5,
+              "p75": 401233.5,
+              "p95": 510745.3,
+              "min": 333906,
+              "max": 561371,
+              "samples": 100
+            }
+          },
+          {
+            "name": "perf/api/entry-create",
+            "stats": {
+              "median": 734420.5,
+              "mean": 774554.87,
+              "p25": 661509.5,
+              "p75": 853789,
+              "p95": 1050956.25,
+              "min": 563956,
+              "max": 1201521,
+              "samples": 30
+            }
+          },
+          {
+            "name": "perf/api/search",
+            "stats": {
+              "median": 503783.5,
+              "mean": 517907.2,
+              "p25": 486325.75,
+              "p75": 531536,
+              "p95": 600414.05,
+              "min": 451114,
+              "max": 778959,
+              "samples": 100
+            }
+          }
+        ],
+        "budget": {
+          "workload": {
+            "publishedPosts": 30,
+            "locales": 2,
+            "pages": 4,
+            "tags": 20,
+            "comments": 40,
+            "moments": 10,
+            "friends": 8,
+            "mediaAssets": 25,
+            "mediaAssetAvgBytes": 153600,
+            "edgeHitsPerDay": 1520,
+            "edgeMissesPerDay": 380,
+            "visitsPerDay": 2000
+          },
+          "resources": [
+            {
+              "id": "d1_rows_written",
+              "dailyUsage": 2833,
+              "dailyLimit": 100000,
+              "unit": "rows",
+              "usagePct": 2.83,
+              "status": "ok"
+            },
+            {
+              "id": "d1_rows_read",
+              "dailyUsage": 13683,
+              "dailyLimit": 5000000,
+              "unit": "rows",
+              "usagePct": 0.27,
+              "status": "ok"
+            },
+            {
+              "id": "d1_storage_bytes",
+              "dailyUsage": 630784,
+              "dailyLimit": 5368709120,
+              "unit": "bytes",
+              "usagePct": 0.01,
+              "status": "ok"
+            },
+            {
+              "id": "worker_requests",
+              "dailyUsage": 4087,
+              "dailyLimit": 100000,
+              "unit": "requests",
+              "usagePct": 4.09,
+              "status": "ok"
+            },
+            {
+              "id": "worker_cpu_p95_ms",
+              "dailyUsage": 3.28,
+              "dailyLimit": 10,
+              "unit": "ms",
+              "usagePct": 32.8,
+              "status": "ok",
+              "note": "hot-path p95"
+            },
+            {
+              "id": "r2_storage_bytes",
+              "dailyUsage": 8364361,
+              "dailyLimit": 10737418240,
+              "unit": "bytes",
+              "usagePct": 0.08,
+              "status": "ok"
+            },
+            {
+              "id": "r2_class_a_ops",
+              "dailyUsage": 2224,
+              "dailyLimit": 33333,
+              "unit": "ops",
+              "usagePct": 6.67,
+              "status": "ok",
+              "note": "1M/mo ÷ 30"
+            },
+            {
+              "id": "r2_class_b_ops",
+              "dailyUsage": 751,
+              "dailyLimit": 333333,
+              "unit": "ops",
+              "usagePct": 0.23,
+              "status": "ok",
+              "note": "10M/mo ÷ 30"
+            },
+            {
+              "id": "queue_ops",
+              "dailyUsage": 216,
+              "dailyLimit": 10000,
+              "unit": "ops",
+              "usagePct": 2.16,
+              "status": "ok"
+            }
+          ],
+          "scenarios": [
+            {
+              "id": "mirror_page_edge_miss",
+              "dailyCount": 380,
+              "d1RowsWrittenPerOp": 0,
+              "d1RowsReadPerOp": 0,
+              "r2ClassAPerOp": 0,
+              "r2ClassBPerOp": 1,
+              "queueOpsPerOp": 0,
+              "cpuMedianMs": 0.04,
+              "cpuP95Ms": 0.1,
+              "dailyD1RowsWritten": 0,
+              "dailyD1RowsRead": 0,
+              "dailyR2ClassAOps": 0,
+              "dailyR2ClassBOps": 380,
+              "dailyQueueOps": 0
+            },
+            {
+              "id": "dynamic_ssr_api_read",
+              "dailyCount": 100,
+              "d1RowsWrittenPerOp": 0,
+              "d1RowsReadPerOp": 26.4,
+              "r2ClassAPerOp": 0,
+              "r2ClassBPerOp": 0,
+              "queueOpsPerOp": 0,
+              "cpuMedianMs": 1.17,
+              "cpuP95Ms": 2.12,
+              "dailyD1RowsWritten": 0,
+              "dailyD1RowsRead": 2640,
+              "dailyR2ClassAOps": 0,
+              "dailyR2ClassBOps": 0,
+              "dailyQueueOps": 0
+            },
+            {
+              "id": "analytics_visit_beacon",
+              "dailyCount": 2000,
+              "d1RowsWrittenPerOp": 1,
+              "d1RowsReadPerOp": 1,
+              "r2ClassAPerOp": 1,
+              "r2ClassBPerOp": 0,
+              "queueOpsPerOp": 0,
+              "cpuMedianMs": 0.57,
+              "cpuP95Ms": 3.28,
+              "queueCpuP95Ms": 0,
+              "dailyD1RowsWritten": 2000,
+              "dailyD1RowsRead": 2000,
+              "dailyR2ClassAOps": 2000,
+              "dailyR2ClassBOps": 0,
+              "dailyQueueOps": 0
+            },
+            {
+              "id": "guest_comment_create",
+              "dailyCount": 15,
+              "d1RowsWrittenPerOp": 25,
+              "d1RowsReadPerOp": 40,
+              "r2ClassAPerOp": 5,
+              "r2ClassBPerOp": 6,
+              "queueOpsPerOp": 6,
+              "cpuMedianMs": 1.83,
+              "cpuP95Ms": 2.17,
+              "queueCpuP95Ms": 7.5,
+              "dailyD1RowsWritten": 375,
+              "dailyD1RowsRead": 600,
+              "dailyR2ClassAOps": 75,
+              "dailyR2ClassBOps": 90,
+              "dailyQueueOps": 90
+            },
+            {
+              "id": "admin_dashboard_read",
+              "dailyCount": 30,
+              "d1RowsWrittenPerOp": 0,
+              "d1RowsReadPerOp": 65.33,
+              "r2ClassAPerOp": 0,
+              "r2ClassBPerOp": 0,
+              "queueOpsPerOp": 0,
+              "cpuMedianMs": 0.42,
+              "cpuP95Ms": 0.53,
+              "dailyD1RowsWritten": 0,
+              "dailyD1RowsRead": 1959.9999999999998,
+              "dailyR2ClassAOps": 0,
+              "dailyR2ClassBOps": 0,
+              "dailyQueueOps": 0
+            },
+            {
+              "id": "entry_body_edit_burst_sync",
+              "dailyCount": 2,
+              "d1RowsWrittenPerOp": 129,
+              "d1RowsReadPerOp": 524.5,
+              "r2ClassAPerOp": 13.5,
+              "r2ClassBPerOp": 18.5,
+              "queueOpsPerOp": 18,
+              "cpuMedianMs": 40.78,
+              "cpuP95Ms": 47.96,
+              "dailyD1RowsWritten": 258,
+              "dailyD1RowsRead": 1049,
+              "dailyR2ClassAOps": 27,
+              "dailyR2ClassBOps": 37,
+              "dailyQueueOps": 36
+            },
+            {
+              "id": "entry_publish_full_sync",
+              "dailyCount": 1,
+              "d1RowsWrittenPerOp": 77,
+              "d1RowsReadPerOp": 938,
+              "r2ClassAPerOp": 32,
+              "r2ClassBPerOp": 37,
+              "queueOpsPerOp": 24,
+              "cpuMedianMs": 52.46,
+              "cpuP95Ms": 52.46,
+              "dailyD1RowsWritten": 77,
+              "dailyD1RowsRead": 938,
+              "dailyR2ClassAOps": 32,
+              "dailyR2ClassBOps": 37,
+              "dailyQueueOps": 24
+            },
+            {
+              "id": "deploy_refresh_steady",
+              "dailyCount": 1,
+              "d1RowsWrittenPerOp": 43,
+              "d1RowsReadPerOp": 1750,
+              "r2ClassAPerOp": 66,
+              "r2ClassBPerOp": 159,
+              "queueOpsPerOp": 66,
+              "cpuMedianMs": 186.28,
+              "cpuP95Ms": 186.28,
+              "dailyD1RowsWritten": 43,
+              "dailyD1RowsRead": 1750,
+              "dailyR2ClassAOps": 66,
+              "dailyR2ClassBOps": 159,
+              "dailyQueueOps": 66
+            },
+            {
+              "id": "internal_noise_writes",
+              "dailyCount": 10,
+              "d1RowsWrittenPerOp": 8,
+              "d1RowsReadPerOp": 1,
+              "r2ClassAPerOp": 0,
+              "r2ClassBPerOp": 0,
+              "queueOpsPerOp": 0,
+              "cpuMedianMs": 0.54,
+              "cpuP95Ms": 0.78,
+              "dailyD1RowsWritten": 80,
+              "dailyD1RowsRead": 10,
+              "dailyR2ClassAOps": 0,
+              "dailyR2ClassBOps": 0,
+              "dailyQueueOps": 0
+            },
+            {
+              "id": "hourly_maintenance_cron",
+              "dailyCount": 24,
+              "d1RowsWrittenPerOp": 0,
+              "d1RowsReadPerOp": 114,
+              "r2ClassAPerOp": 1,
+              "r2ClassBPerOp": 2,
+              "queueOpsPerOp": 0,
+              "cpuMedianMs": 1.72,
+              "cpuP95Ms": 1.96,
+              "dailyD1RowsWritten": 0,
+              "dailyD1RowsRead": 2736,
+              "dailyR2ClassAOps": 24,
+              "dailyR2ClassBOps": 48,
+              "dailyQueueOps": 0
+            }
+          ],
+          "d1TableMultipliers": {
+            "d1_migrations": 2,
+            "users": 3,
+            "oauth_accounts": 3,
+            "sessions": 6,
+            "api_tokens": 3,
+            "site_settings": 3,
+            "plugin_kv": 2,
+            "plugin_tables": 3,
+            "site_assets": 2,
+            "background_jobs": 5,
+            "page_input_deps": 3,
+            "entries": 8,
+            "entry_translations": 4,
+            "entry_embeds": 3,
+            "media_assets": 5,
+            "media_variants": 3,
+            "media_references": 3,
+            "tags": 2,
+            "entry_tags": 3,
+            "categories": 4,
+            "comments": 7,
+            "entries_fts": 1,
+            "entries_fts_data": 1,
+            "entries_fts_idx": 1,
+            "entries_fts_content": 1,
+            "entries_fts_docsize": 1,
+            "entries_fts_config": 1,
+            "moments": 3,
+            "friends": 6,
+            "entry_stats": 1,
+            "analytics_buckets": 2,
+            "analytics_events": 1,
+            "analytics_dict": 2,
+            "analytics_rollups": 1,
+            "notification_channels": 2,
+            "entry_revisions": 3
+          }
+        },
+        "codeHealth": {
+          "summary": {
+            "srcFiles": 582,
+            "srcLoc": 76818,
+            "testFiles": 189,
+            "testLoc": 75993,
+            "testSrcRatio": 0.989,
+            "churnWindowDays": 30
+          },
+          "hotspots": [
+            {
+              "file": "plugins/entries/src/server/entries-update.ts",
+              "score": 12905,
+              "churn": 29,
+              "loc": 350,
+              "branches": 95
+            },
+            {
+              "file": "plugins/media/src/server.ts",
+              "score": 9000,
+              "churn": 25,
+              "loc": 316,
+              "branches": 44
+            },
+            {
+              "file": "plugins/r2-mirror/src/mirror/plan.ts",
+              "score": 8260,
+              "churn": 28,
+              "loc": 247,
+              "branches": 48
+            },
+            {
+              "file": "scripts/bench/free-tier-budget.ts",
+              "score": 8232,
+              "churn": 6,
+              "loc": 1279,
+              "branches": 93
+            },
+            {
+              "file": "plugins/entries/src/server.ts",
+              "score": 8075,
+              "churn": 25,
+              "loc": 296,
+              "branches": 27
+            },
+            {
+              "file": "plugins/entries/src/server/entries-create.ts",
+              "score": 7964,
+              "churn": 22,
+              "loc": 307,
+              "branches": 55
+            },
+            {
+              "file": "packages/theme-classic/src/pages/Entry.tsx",
+              "score": 7952,
+              "churn": 28,
+              "loc": 266,
+              "branches": 18
+            },
+            {
+              "file": "plugins/r2-mirror/src/mirror/sync-chunked.ts",
+              "score": 7413,
+              "churn": 21,
+              "loc": 306,
+              "branches": 47
+            },
+            {
+              "file": "plugins/entries/src/ssr.tsx",
+              "score": 6930,
+              "churn": 22,
+              "loc": 273,
+              "branches": 42
+            },
+            {
+              "file": "packages/blog-core/src/fast-reader/entries.ts",
+              "score": 6120,
+              "churn": 15,
+              "loc": 336,
+              "branches": 72
+            }
+          ],
+          "subsystems": [
+            {
+              "subsystem": "plugins/entries/src/server",
+              "files": 26,
+              "tinyFiles": 6,
+              "loc": 4889,
+              "branches": 732,
+              "churn": 194,
+              "score": 32895
+            },
+            {
+              "subsystem": "plugins/media/src/lib",
+              "files": 18,
+              "tinyFiles": 2,
+              "loc": 3177,
+              "branches": 480,
+              "churn": 86,
+              "score": 17261
+            },
+            {
+              "subsystem": "plugins/importer/src/lib",
+              "files": 15,
+              "tinyFiles": 1,
+              "loc": 3334,
+              "branches": 534,
+              "churn": 43,
+              "score": 16503
+            },
+            {
+              "subsystem": "plugins/friends/src/server",
+              "files": 16,
+              "tinyFiles": 2,
+              "loc": 2715,
+              "branches": 343,
+              "churn": 69,
+              "score": 14062
+            },
+            {
+              "subsystem": "plugins/r2-mirror/src/mirror",
+              "files": 14,
+              "tinyFiles": 2,
+              "loc": 2527,
+              "branches": 423,
+              "churn": 139,
+              "score": 13172
+            },
+            {
+              "subsystem": "packages/blog-admin/src/lib",
+              "files": 13,
+              "tinyFiles": 2,
+              "loc": 2439,
+              "branches": 403,
+              "churn": 27,
+              "score": 12485
+            },
+            {
+              "subsystem": "plugins/comments/src/server",
+              "files": 15,
+              "tinyFiles": 2,
+              "loc": 2271,
+              "branches": 289,
+              "churn": 90,
+              "score": 11605
+            },
+            {
+              "subsystem": "plugins/media/src/server",
+              "files": 13,
+              "tinyFiles": 2,
+              "loc": 2221,
+              "branches": 279,
+              "churn": 53,
+              "score": 10983
+            },
+            {
+              "subsystem": "plugins/analytics-insights/src/core",
+              "files": 11,
+              "tinyFiles": 1,
+              "loc": 2405,
+              "branches": 391,
+              "churn": 56,
+              "score": 10935
+            },
+            {
+              "subsystem": "plugins/entries/src/i18n",
+              "files": 16,
+              "tinyFiles": 12,
+              "loc": 1145,
+              "branches": 1,
+              "churn": 95,
+              "score": 8197
+            }
+          ],
+          "crossPluginPatterns": [
+            {
+              "pattern": "src/server.ts",
+              "count": 14,
+              "totalLoc": 2186,
+              "files": [
+                "plugins/ai-summary/src/server.ts",
+                "plugins/analytics-insights/src/server.ts",
+                "plugins/analytics/src/server.ts",
+                "plugins/categories/src/server.ts",
+                "plugins/comments/src/server.ts",
+                "plugins/entries/src/server.ts",
+                "plugins/friends/src/server.ts",
+                "plugins/importer/src/server.ts",
+                "plugins/media/src/server.ts",
+                "plugins/moments/src/server.ts",
+                "plugins/r2-mirror/src/server.ts",
+                "plugins/revisions/src/server.ts",
+                "plugins/search/src/server.ts",
+                "plugins/tags/src/server.ts"
+              ]
+            },
+            {
+              "pattern": "src/ssr.tsx",
+              "count": 11,
+              "totalLoc": 1656,
+              "files": [
+                "plugins/ai-summary/src/ssr.tsx",
+                "plugins/analytics-insights/src/ssr.tsx",
+                "plugins/analytics/src/ssr.tsx",
+                "plugins/categories/src/ssr.tsx",
+                "plugins/comments/src/ssr.tsx",
+                "plugins/entries/src/ssr.tsx",
+                "plugins/friends/src/ssr.tsx",
+                "plugins/media/src/ssr.tsx",
+                "plugins/moments/src/ssr.tsx",
+                "plugins/search/src/ssr.tsx",
+                "plugins/tags/src/ssr.tsx"
+              ]
+            },
+            {
+              "pattern": "src/admin/api.ts",
+              "count": 9,
+              "totalLoc": 1238,
+              "files": [
+                "plugins/analytics-insights/src/admin/api.ts",
+                "plugins/categories/src/admin/api.ts",
+                "plugins/comments/src/admin/api.ts",
+                "plugins/entries/src/admin/api.ts",
+                "plugins/friends/src/admin/api.ts",
+                "plugins/importer/src/admin/api.ts",
+                "plugins/media/src/admin/api.ts",
+                "plugins/moments/src/admin/api.ts",
+                "plugins/revisions/src/admin/api.ts"
+              ]
+            },
+            {
+              "pattern": "src/server/routes-public.ts",
+              "count": 5,
+              "totalLoc": 1107,
+              "files": [
+                "plugins/analytics/src/server/routes-public.ts",
+                "plugins/categories/src/server/routes-public.ts",
+                "plugins/comments/src/server/routes-public.ts",
+                "plugins/entries/src/server/routes-public.ts",
+                "plugins/friends/src/server/routes-public.ts"
+              ]
+            },
+            {
+              "pattern": "src/server/mcp-tools.ts",
+              "count": 7,
+              "totalLoc": 946,
+              "files": [
+                "plugins/analytics/src/server/mcp-tools.ts",
+                "plugins/comments/src/server/mcp-tools.ts",
+                "plugins/entries/src/server/mcp-tools.ts",
+                "plugins/friends/src/server/mcp-tools.ts",
+                "plugins/media/src/server/mcp-tools.ts",
+                "plugins/moments/src/server/mcp-tools.ts",
+                "plugins/search/src/server/mcp-tools.ts"
+              ]
+            },
+            {
+              "pattern": "src/server/routes.ts",
+              "count": 9,
+              "totalLoc": 807,
+              "files": [
+                "plugins/ai-summary/src/server/routes.ts",
+                "plugins/analytics-insights/src/server/routes.ts",
+                "plugins/analytics/src/server/routes.ts",
+                "plugins/friends/src/server/routes.ts",
+                "plugins/media/src/server/routes.ts",
+                "plugins/r2-mirror/src/server/routes.ts",
+                "plugins/revisions/src/server/routes.ts",
+                "plugins/search/src/server/routes.ts",
+                "plugins/tags/src/server/routes.ts"
+              ]
+            },
+            {
+              "pattern": "src/server/routes-admin.ts",
+              "count": 3,
+              "totalLoc": 770,
+              "files": [
+                "plugins/categories/src/server/routes-admin.ts",
+                "plugins/comments/src/server/routes-admin.ts",
+                "plugins/friends/src/server/routes-admin.ts"
+              ]
+            },
+            {
+              "pattern": "src/island.ts",
+              "count": 3,
+              "totalLoc": 711,
+              "files": [
+                "plugins/comments/src/island.ts",
+                "plugins/friends/src/island.ts",
+                "plugins/search/src/island.ts"
+              ]
+            },
+            {
+              "pattern": "src/server/fast-reader.ts",
+              "count": 3,
+              "totalLoc": 570,
+              "files": [
+                "plugins/friends/src/server/fast-reader.ts",
+                "plugins/media/src/server/fast-reader.ts",
+                "plugins/moments/src/server/fast-reader.ts"
+              ]
+            },
+            {
+              "pattern": "src/server/media-hooks.ts",
+              "count": 4,
+              "totalLoc": 569,
+              "files": [
+                "plugins/comments/src/server/media-hooks.ts",
+                "plugins/entries/src/server/media-hooks.ts",
+                "plugins/friends/src/server/media-hooks.ts",
+                "plugins/moments/src/server/media-hooks.ts"
+              ]
+            }
+          ],
+          "knip": {
+            "available": true,
+            "totalIssues": 150,
+            "unusedFiles": 0,
+            "unusedExports": 38,
+            "unusedTypes": 32,
+            "unusedDeps": 20,
+            "unlistedDeps": 14,
+            "duplicates": 46,
+            "topFiles": [
+              {
+                "file": "scripts/bench/compare.ts",
+                "issues": 14,
+                "kinds": [
+                  "exports",
+                  "types"
+                ]
+              },
+              {
+                "file": "plugins/analytics-insights/src/admin/model.ts",
+                "issues": 9,
+                "kinds": [
+                  "exports",
+                  "types"
+                ]
+              },
+              {
+                "file": "plugins/analytics-insights/src/admin/chart-legend.ts",
+                "issues": 4,
+                "kinds": [
+                  "exports"
+                ]
+              },
+              {
+                "file": "plugins/importer/src/lib/zip-native.ts",
+                "issues": 3,
+                "kinds": [
+                  "exports"
+                ]
+              },
+              {
+                "file": "packages/blog-admin/package.json",
+                "issues": 2,
+                "kinds": [
+                  "deps"
+                ]
+              },
+              {
+                "file": "plugins/ai-summary/package.json",
+                "issues": 2,
+                "kinds": [
+                  "deps"
+                ]
+              },
+              {
+                "file": "plugins/ai-summary/src/ssr.tsx",
+                "issues": 2,
+                "kinds": [
+                  "unlisted",
+                  "duplicates"
+                ]
+              },
+              {
+                "file": "plugins/analytics/package.json",
+                "issues": 2,
+                "kinds": [
+                  "deps"
+                ]
+              },
+              {
+                "file": "plugins/analytics/src/i18n/index.ts",
+                "issues": 2,
+                "kinds": [
+                  "types"
+                ]
+              },
+              {
+                "file": "plugins/categories/src/i18n/index.ts",
+                "issues": 2,
+                "kinds": [
+                  "types"
+                ]
+              }
+            ]
+          },
+          "jscpd": {
+            "available": true,
+            "clones": 164,
+            "duplicatedLines": 1996,
+            "totalLines": 96899,
+            "percentage": 2.06,
+            "topClones": [
+              {
+                "firstFile": "packages/theme-classic/src/pages/CategoryDetail.tsx",
+                "firstStartLine": 111,
+                "firstEndLine": 152,
+                "secondFile": "packages/theme-classic/src/pages/Home.tsx",
+                "secondStartLine": 41,
+                "secondEndLine": 82,
+                "lines": 42
+              },
+              {
+                "firstFile": "plugins/entries/src/admin/EntryEditorPage.vue",
+                "firstStartLine": 20,
+                "firstEndLine": 60,
+                "secondFile": "plugins/entries/src/admin/use-entry-editor.ts",
+                "secondStartLine": 299,
+                "secondEndLine": 339,
+                "lines": 41
+              },
+              {
+                "firstFile": "plugins/analytics/package.json",
+                "firstStartLine": 10,
+                "firstEndLine": 39,
+                "secondFile": "plugins/media/package.json",
+                "secondStartLine": 10,
+                "secondEndLine": 39,
+                "lines": 30
+              },
+              {
+                "firstFile": "plugins/analytics/package.json",
+                "firstStartLine": 10,
+                "firstEndLine": 37,
+                "secondFile": "plugins/categories/package.json",
+                "secondStartLine": 10,
+                "secondEndLine": 37,
+                "lines": 28
+              },
+              {
+                "firstFile": "plugins/analytics/package.json",
+                "firstStartLine": 10,
+                "firstEndLine": 37,
+                "secondFile": "plugins/moments/package.json",
+                "secondStartLine": 10,
+                "secondEndLine": 37,
+                "lines": 28
+              },
+              {
+                "firstFile": "plugins/entries/src/admin/EntriesPage.vue",
+                "firstStartLine": 105,
+                "firstEndLine": 130,
+                "secondFile": "plugins/entries/src/admin/use-entries-batch-actions.ts",
+                "secondStartLine": 237,
+                "secondEndLine": 262,
+                "lines": 26
+              },
+              {
+                "firstFile": "packages/blog-core/src/theme.ts",
+                "firstStartLine": 76,
+                "firstEndLine": 100,
+                "secondFile": "packages/theme-classic/src/types.ts",
+                "secondStartLine": 223,
+                "secondEndLine": 247,
+                "lines": 25
+              },
+              {
+                "firstFile": "packages/blog-core/src/theme.ts",
+                "firstStartLine": 53,
+                "firstEndLine": 76,
+                "secondFile": "packages/theme-classic/src/types.ts",
+                "secondStartLine": 198,
+                "secondEndLine": 221,
+                "lines": 24
+              },
+              {
+                "firstFile": "plugins/entries/package.json",
+                "firstStartLine": 46,
+                "firstEndLine": 69,
+                "secondFile": "plugins/friends/package.json",
+                "secondStartLine": 42,
+                "secondEndLine": 65,
+                "lines": 24
+              },
+              {
+                "firstFile": "plugins/analytics-insights/package.json",
+                "firstStartLine": 10,
+                "firstEndLine": 31,
+                "secondFile": "plugins/analytics/package.json",
+                "secondStartLine": 10,
+                "secondEndLine": 31,
+                "lines": 22
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
